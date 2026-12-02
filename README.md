@@ -1,31 +1,38 @@
-Advent of Code 2026 en JavaScript 🎄
+# Advent of Code 2026 en JavaScript 🎄
 
-Este repositorio recoge mis soluciones al Advent of Code 2026, un calendario de adviento con un pequeño reto de programación cada día del 1 al 25 de diciembre.
+Este repositorio recoge mis soluciones al [Advent of Code 2026](https://adventofcode.com/2026), un calendario de adviento con un pequeño reto de programación cada día del 1 al 25 de diciembre.
 
-Este año lo estoy resolviendo en JavaScript con el objetivo de practicar el lenguaje, mejorar mi forma de plantear problemas y aprender buenas prácticas por el camino.
+Este año lo estoy resolviendo en **JavaScript** con el objetivo de practicar el lenguaje, mejorar mi forma de plantear problemas y aprender buenas prácticas por el camino.
 
-Objetivos
-Afianzar los fundamentos de JS: arrays, Map, Set, funciones, métodos de ordenación y recorrido de datos.
-Aprender a descomponer un problema en pasos pequeños.
-Escribir código cada vez más limpio, legible y eficiente.
-Mantener la constancia durante todo el mes de diciembre.
+## Objetivos
 
-Cada solución incluye mi enfoque para el reto.
+- Afianzar los fundamentos de JS.
+- Aprender a descomponer un problema en pasos pequeños.
+- Escribir código cada vez más limpio, legible y eficiente.
+- Mantener la constancia durante todo el mes de diciembre.
 
-Cómo ejecutar una solución
+Cada solución incluye mi enfoque para el reto y, cuando lo veo útil, comentarios explicando el razonamiento.
 
-Necesitas tener Node.js instalado. Desde la carpeta del proyecto:
+## Cómo ejecutar una solución
 
+Necesitas tener [Node.js](https://nodejs.org/) instalado. Desde la carpeta del proyecto:
+
+```
 node nombre-del-archivo.js
-Progreso
-Día	Estado
-1	✔️ Completado
-2	🚧 En curso
-...	...
-25	⏳ Pendiente
+```
 
-Notas
-Los inputs de cada día son personales de cada participante, así que las soluciones pueden no dar el resultado correcto con otros datos.
-Este repositorio es un diario de aprendizaje: algunas soluciones irán mejorando con el tiempo.
+## Progreso
 
-¡Feliz Navidad!
+| Día | Estado |
+| --- | ------ |
+| 1   | ✔️ Completado |
+| 2   | 🚧 En curso |
+| ... | ... |
+| 25  | ⏳ Pendiente |
+
+## Notas
+
+- Los *inputs* de cada día son personales de cada participante, así que las soluciones pueden no dar el resultado correcto con otros datos.
+- Este repositorio es un diario de aprendizaje: algunas soluciones irán mejorando con el tiempo.
+
+¡Feliz Navidad loquetes! 🎅
