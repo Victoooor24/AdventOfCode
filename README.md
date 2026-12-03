@@ -27,6 +27,7 @@ node nombre-del-archivo.js
 | --- | ------ |
 | 1   | ✔️ Completado |
 | 2   | 🚧 En curso |
+| 3   | ⏳ Pendiente |
 | ... | ... |
 | 25  | ⏳ Pendiente |
 
