@@ -25,9 +25,10 @@ node nombre-del-archivo.js
 
 | Día | Estado |
 | --- | ------ |
-| 1   | ✔️ Completado |
-| 2   | 🚧 En curso |
+| [1](./Dia1)   | ✔️ Completado |
+| [2](./Dia2)   | 🚧 En curso |
 | 3   | ⏳ Pendiente |
+| 4   | ⏳ Pendiente |
 | ... | ... |
 | 25  | ⏳ Pendiente |
 
